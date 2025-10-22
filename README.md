@@ -2,7 +2,7 @@
 Java CLI Inventory Management System
 
 
-This Inventory Mnagement system is built with java. it helps to manage a small inventory by tracking product ID, name, price, quantity. This projext shows how to use object-oriented programming, file handling and collections in java.
+This Inventory Management system is a small project built with java. it helps to manage a small inventory by tracking product ID, name, price, quantity. This projext shows how to use object-oriented programming, file handling and collections in java.
 
 Features
 
